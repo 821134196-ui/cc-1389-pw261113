@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fstree-snapshot"
+version = "1.0.0"
+description = "Incremental, sparse-aware file-tree snapshots with selective, resumable, non-clobbering restore"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+fstree-snapshot = "fstree_snapshot.cli:entrypoint"
+
+[tool.setuptools]
+packages = ["fstree_snapshot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
